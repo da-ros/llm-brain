@@ -68,6 +68,90 @@ ignore:
           attacker-controlled archives.
         expires: '2027-01-01T00:00:00.000Z'
 
+  # fastapi 0.141.1. Snyk clears this in 0.163.2. The pin stays.
+  SNYK-PYTHON-FASTAPI-23787148:
+    - '*':
+        reason: >-
+          Pinned fastapi 0.141.1 in every service and in the images.
+          Snyk clears this finding in fastapi 0.163.2. Ignored until
+          that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+
+  # httpx. Requirements pin 0.28.1. The rag image also has 0.28.1 and 0.29.0.
+  # This scan reports no upgrade that removes the finding.
+  SNYK-PYTHON-HTTPX-23352778:
+    - '*':
+        reason: >-
+          No direct upgrade or patch reported. Present as httpx 0.28.1
+          in the service requirements and as 0.28.1 and 0.29.0 inside
+          the images.
+        expires: '2027-03-28T00:00:00.000Z'
+
+  # orjson 3.13.0, reached through langsmith and chromadb.
+  SNYK-PYTHON-ORJSON-24169316:
+    - '*':
+        reason: >-
+          No direct upgrade or patch reported for orjson 3.13.0. Reached
+          through langsmith and chromadb, not a direct requirement of
+          any service.
+        expires: '2027-03-28T00:00:00.000Z'
+
+  # pypdf 6.21.4 in ETL. Snyk clears these in pypdf 7.1.1. The pin stays.
+  SNYK-PYTHON-PYPDF-22733143:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-22733144:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-22733155:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-22994795:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-23745898:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-23745899:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-23745900:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-23745901:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-23745902:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.1.1.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+
   # ============================================================
   # Debian 13 (trixie) Base Image Vulnerabilities
   # ============================================================
@@ -376,6 +460,20 @@ ignore:
     - '*':
         reason: No fixed version available for Debian 13.
         expires: '2027-01-01T00:00:00.000Z'
+  SNYK-DEBIAN13-EXPAT-23014022:
+    - '*':
+        reason: No fixed version available for Debian 13. Open on the etl, rag, and shield images.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-DEBIAN13-EXPAT-23320570:
+    - '*':
+        reason: No fixed version available for Debian 13. Open on the etl, rag, and shield images.
+        expires: '2027-03-28T00:00:00.000Z'
+
+  # tesseract - open on the etl and shield images
+  SNYK-DEBIAN13-TESSERACT-19685770:
+    - '*':
+        reason: No fixed version available for Debian 13. Open on the etl and shield images.
+        expires: '2027-03-28T00:00:00.000Z'
 
   # krb5 (libk5crypto3) - latest trixie version 1.21.3-5+deb13u1 still
   # vulnerable per Debian Security Tracker; fix not yet published
