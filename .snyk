@@ -152,6 +152,60 @@ ignore:
           Ignored until that upgrade is taken.
         expires: '2027-03-28T00:00:00.000Z'
 
+  # pymongo 4.18.3. Snyk clears this in 4.20.3. The pin stays.
+  SNYK-PYTHON-PYMONGO-24357064:
+    - '*':
+        reason: >-
+          Pinned pymongo 4.18.3 in the services and in the images.
+          Snyk clears this finding in pymongo 4.20.3. Ignored until
+          that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+
+  # pypdf 6.21.4 in ETL. Newer IDs than the block above. Snyk clears
+  # these in pypdf 7.2.0. The pin stays.
+  SNYK-PYTHON-PYPDF-24357044:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.2.0.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-24357045:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.2.0.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-PYPDF-24357047:
+    - '*':
+        reason: >-
+          Pinned pypdf 6.21.4 in ETL. Snyk clears this finding in pypdf 7.2.0.
+          Ignored until that upgrade is taken.
+        expires: '2027-03-28T00:00:00.000Z'
+
+  # pdfminer.six, reached through pdfplumber in ETL. No upgrade reported.
+  SNYK-PYTHON-PDFMINERSIX-24223825:
+    - '*':
+        reason: >-
+          No direct upgrade or patch reported for pdfminer.six 20260107.
+          Reached through etl > pdfplumber 0.11.10, not a direct
+          requirement of the service.
+        expires: '2027-03-28T00:00:00.000Z'
+
+  # orjson 3.13.0. Newer IDs than SNYK-PYTHON-ORJSON-24169316. Still no
+  # upgrade reported. Reached through chromadb.
+  SNYK-PYTHON-ORJSON-24223713:
+    - '*':
+        reason: >-
+          No direct upgrade or patch reported for orjson 3.13.0. Reached
+          through chromadb, not a direct requirement of any service.
+        expires: '2027-03-28T00:00:00.000Z'
+  SNYK-PYTHON-ORJSON-24337611:
+    - '*':
+        reason: >-
+          No direct upgrade or patch reported for orjson 3.13.0. Reached
+          through chromadb, not a direct requirement of any service.
+        expires: '2027-03-28T00:00:00.000Z'
+
   # ============================================================
   # Debian 13 (trixie) Base Image Vulnerabilities
   # ============================================================
