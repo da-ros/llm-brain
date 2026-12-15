@@ -1,5 +1,7 @@
 # llm-brain — AI-Augmented Digital Brain
 
+See demo and full case study: [pedrorodas.com/projects](https://www.pedrorodas.com/#projects)
+
 Encefalus is a local, multi-tenant personal knowledge system. A person uploads the files that make up their life — notes, mail, spreadsheets, images, and video — and the system turns them into memory the model can search, answer from, and reason over. The same account can chat in the browser or on an iPhone. Free chat uses the base model. Premium chat uses that person’s memory. Premium on the phone can also run a LoRA pack trained on that person’s records, with no network.
 
 This repository is the MVP for the UPS MSc thesis *AI-Augmented Digital Brain*.
@@ -307,3 +309,5 @@ In Cursor, `/opsx-propose`, `/opsx-apply`, and `/opsx-archive` drive the same fi
 ## Contributing
 
 Commits follow [Conventional Commits](https://www.conventionalcommits.org/). See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+See demo and full case study: [pedrorodas.com/projects](https://www.pedrorodas.com/#projects)
